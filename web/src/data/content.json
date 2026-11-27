@@ -1,0 +1,813 @@
+{
+ "categories": [
+  {
+   "key": "ctrl",
+   "name": "Control & Compliance",
+   "blurb": "Restrict access, lock periods and catch errors before they are posted."
+  },
+  {
+   "key": "auto",
+   "name": "Automation & Productivity",
+   "blurb": "Cut repetitive entry with imports, recurring vouchers and automatic backups."
+  },
+  {
+   "key": "fin",
+   "name": "Financial & Banking",
+   "blurb": "Connect Tally with bank, payment and investment records."
+  },
+  {
+   "key": "inv",
+   "name": "Inventory & Manufacturing",
+   "blurb": "Plan materials, track quality and cost production inside Tally."
+  },
+  {
+   "key": "doc",
+   "name": "Documents & Print",
+   "blurb": "Professional invoices, letters and linked documents, straight from Tally."
+  },
+  {
+   "key": "hr",
+   "name": "HR & Payroll",
+   "blurb": "Leave management and cost-centre reporting."
+  },
+  {
+   "key": "sales",
+   "name": "Sales & Communication",
+   "blurb": "Track salespeople and reach customers on WhatsApp."
+  }
+ ],
+ "products": [
+  {
+   "slug": "duplicate-reference-number-check",
+   "name": "Duplicate Reference Number Check",
+   "category": "ctrl",
+   "isNew": false,
+   "description": "Prevent duplicate purchase invoices by checking supplier invoice numbers at the time of entry. Avoid double payments and maintain accurate records by flagging potential duplicates.",
+   "features": [
+    "Duplicate detection",
+    "Real-time alerts",
+    "Reference validation"
+   ],
+   "bestFor": "All businesses"
+  },
+  {
+   "slug": "gstr-2b-reconciliation",
+   "name": "GSTR-2B Reconciliation",
+   "category": "ctrl",
+   "isNew": false,
+   "description": "Easily perform GSTR-2A and GSTR-2B reconciliation directly in Tally. Match your purchase records with supplier-filed returns, identify discrepancies, and ensure GST compliance.",
+   "features": [
+    "GSTR-2A reconciliation",
+    "GSTR-2B matching",
+    "Discrepancy identification"
+   ],
+   "bestFor": "All GST registered businesses"
+  },
+  {
+   "slug": "ledger-blocking",
+   "name": "Ledger Blocking",
+   "category": "ctrl",
+   "isNew": false,
+   "description": "Block specific ledgers user-wise in Tally. Users can only access unblocked ledgers assigned to them, ensuring data security and preventing unauthorized access.",
+   "features": [
+    "User-wise blocking",
+    "Ledger access control",
+    "Security management"
+   ],
+   "bestFor": "All businesses"
+  },
+  {
+   "slug": "lock-tally-data",
+   "name": "Lock Tally Data",
+   "category": "ctrl",
+   "isNew": false,
+   "description": "Block any dates or periods in Tally to prevent entries. Secure historical data from modifications, ensure period-end integrity, and maintain audit trails.",
+   "features": [
+    "Date-wise locking",
+    "Period blocking",
+    "Data security"
+   ],
+   "bestFor": "All businesses"
+  },
+  {
+   "slug": "maker-checker-approval",
+   "name": "Maker-Checker Approval",
+   "category": "ctrl",
+   "isNew": false,
+   "description": "Define user roles for transaction approval workflows. The Maker enters transactions while the Checker verifies and approves them. Ensures all your transactions are properly verified and passed through appropriate authorization before posting.",
+   "features": [
+    "Role-based access",
+    "Approval workflows",
+    "Transaction verification"
+   ],
+   "bestFor": "Manufacturing"
+  },
+  {
+   "slug": "negative-stock-block",
+   "name": "Negative Stock Block",
+   "category": "ctrl",
+   "isNew": false,
+   "description": "Prevent entries that would result in negative stock quantities. Maintain inventory accuracy by blocking transactions that would oversell available stock.",
+   "features": [
+    "Negative stock prevention",
+    "Real-time validation",
+    "Error blocking"
+   ],
+   "bestFor": "Manufacturing"
+  },
+  {
+   "slug": "stock-item-blocking",
+   "name": "Stock Item Blocking",
+   "category": "ctrl",
+   "isNew": false,
+   "description": "Block specific stock items user-wise in Tally. Control inventory access so users can only view and transact with items they're authorized to handle.",
+   "features": [
+    "Item-wise blocking",
+    "User access control",
+    "Inventory security"
+   ],
+   "bestFor": "Manufacturing"
+  },
+  {
+   "slug": "auto-backup",
+   "name": "Auto Backup",
+   "category": "auto",
+   "isNew": false,
+   "description": "A must-have add-on for every organization to restore and recover crucial accounting data. Automatically backup your data when closing the company, organized into month-wise and date-wise folders for easy retrieval.",
+   "features": [
+    "Automatic backups",
+    "Date-wise organization",
+    "Month-wise folders"
+   ],
+   "bestFor": "All businesses"
+  },
+  {
+   "slug": "auto-recurring-vouchers",
+   "name": "Auto Recurring Vouchers",
+   "category": "auto",
+   "isNew": false,
+   "description": "Enter monthly recurring vouchers with a single click. Automate repetitive entries like rent, insurance, and subscriptions, saving time and ensuring consistency.",
+   "features": [
+    "Recurring entries",
+    "Auto-generation",
+    "Scheduled vouchers"
+   ],
+   "bestFor": "All businesses"
+  },
+  {
+   "slug": "bulk-outstanding-mail",
+   "name": "Bulk Outstanding Mail",
+   "category": "auto",
+   "isNew": false,
+   "description": "Send outstanding reminders to groups of customers like Sundry Debtors in bulk. Automate your collections process and recover outstanding amounts faster with professional payment reminders directly from Tally.",
+   "features": [
+    "Bulk email sending",
+    "Customizable templates",
+    "Scheduled reminders"
+   ],
+   "bestFor": "Trading"
+  },
+  {
+   "slug": "customized-interest-calculation",
+   "name": "Customized Interest Calculation",
+   "category": "auto",
+   "isNew": false,
+   "description": "Custom interest calculation formulas tailored to your business needs. Generate detailed reports of interest payable or receivable with accurate calculations.",
+   "features": [
+    "Custom formulas",
+    "Flexible calculations",
+    "Detailed reports"
+   ],
+   "bestFor": "Trading"
+  },
+  {
+   "slug": "excel-import",
+   "name": "Excel Import",
+   "category": "auto",
+   "isNew": false,
+   "description": "Import any transaction and any master from Excel to Tally seamlessly. Dramatically reduce manual data entry work, minimize errors, and save countless hours of repetitive data input.",
+   "features": [
+    "Bulk data import",
+    "Excel template support",
+    "Data validation"
+   ],
+   "bestFor": "All businesses"
+  },
+  {
+   "slug": "payroll-voucher-import",
+   "name": "Payroll Voucher Import",
+   "category": "auto",
+   "isNew": false,
+   "description": "Import payroll entries from Excel to Tally effortlessly. Reduce manual payroll data entry work, minimize errors, and process large employee payrolls quickly.",
+   "features": [
+    "Excel import",
+    "Bulk payroll",
+    "Data validation"
+   ],
+   "bestFor": "All businesses with employees"
+  },
+  {
+   "slug": "bank-statement-import",
+   "name": "Bank Statement Import",
+   "category": "fin",
+   "isNew": false,
+   "description": "Directly import bank statement Excel files into Tally. Automate bank reconciliation, reduce manual entry errors, and keep your books synchronized with actual bank transactions.",
+   "features": [
+    "Excel import",
+    "Auto-reconciliation",
+    "Transaction matching"
+   ],
+   "bestFor": "All businesses"
+  },
+  {
+   "slug": "cms-module",
+   "name": "CMS Module",
+   "category": "fin",
+   "isNew": false,
+   "description": "Generate bulk payment Excel files directly from Tally and upload them to net banking. Streamline your corporate payment process with Cash Management System integration.",
+   "features": [
+    "Bulk payment files",
+    "Excel generation",
+    "Bank format support"
+   ],
+   "bestFor": "All businesses"
+  },
+  {
+   "slug": "rtgs-form-print",
+   "name": "RTGS Form Print",
+   "category": "fin",
+   "isNew": false,
+   "description": "Print RTGS payment forms directly from Tally with all required details auto-populated. Customizable to match your bank's specific format requirements.",
+   "features": [
+    "RTGS form generation",
+    "Auto-population",
+    "Bank format support"
+   ],
+   "bestFor": "All businesses"
+  },
+  {
+   "slug": "stock-market-entries-import",
+   "name": "Stock Market Entries Import",
+   "category": "fin",
+   "isNew": false,
+   "description": "Import stock market transaction data directly from your demat account Excel downloads into Tally. Perfect for tracking investments and maintaining accurate portfolio records.",
+   "features": [
+    "Demat import",
+    "Excel integration",
+    "Transaction import"
+   ],
+   "bestFor": "Investment companies"
+  },
+  {
+   "slug": "barcode-module",
+   "name": "Barcode Module",
+   "category": "inv",
+   "isNew": false,
+   "description": "Complete barcode management in Tally—generate barcodes, print barcode labels, and scan barcodes for transactions. Streamline inventory operations with barcode-based data entry.",
+   "features": [
+    "Barcode generation",
+    "Label printing",
+    "Barcode scanning"
+   ],
+   "bestFor": "Manufacturing"
+  },
+  {
+   "slug": "exploded-reports",
+   "name": "Exploded Reports",
+   "category": "inv",
+   "isNew": false,
+   "description": "Open any Tally report in full exploded mode with a single click. Drill down into detailed data views instantly without navigating through multiple screens.",
+   "features": [
+    "One-click explosion",
+    "Detailed views",
+    "Quick navigation"
+   ],
+   "bestFor": "All businesses"
+  },
+  {
+   "slug": "indent-module",
+   "name": "Indent Module",
+   "category": "inv",
+   "isNew": false,
+   "description": "Handle purchase indents—material requests made by branches or departments to head office or other locations within your organization. Streamline internal procurement workflows.",
+   "features": [
+    "Indent creation",
+    "Approval workflow",
+    "Branch management"
+   ],
+   "bestFor": "Manufacturing"
+  },
+  {
+   "slug": "mrp-module",
+   "name": "MRP Module",
+   "category": "inv",
+   "isNew": false,
+   "description": "Material Requirements Planning (MRP) system for calculating materials and components needed to manufacture products. Manage MOQ, reorder levels, and production planning efficiently within Tally.",
+   "features": [
+    "Material planning",
+    "MOQ management",
+    "Reorder level alerts"
+   ],
+   "bestFor": "Manufacturing"
+  },
+  {
+   "slug": "per-unit-cost-report",
+   "name": "Per Unit Cost Report",
+   "category": "inv",
+   "isNew": false,
+   "description": "Customized manufacturing journal vouchers with detailed per-unit cost reporting. Analyze production costs at the unit level for better pricing decisions.",
+   "features": [
+    "Per-unit costing",
+    "Manufacturing reports",
+    "Cost analysis"
+   ],
+   "bestFor": "Manufacturing"
+  },
+  {
+   "slug": "qc-module",
+   "name": "QC Module",
+   "category": "inv",
+   "isNew": false,
+   "description": "Enter and track Quality Check parameters directly in Tally. Customizable to your specific quality requirements, ensuring product quality standards are documented.",
+   "features": [
+    "QC parameters",
+    "Quality tracking",
+    "Customizable checks"
+   ],
+   "bestFor": "Manufacturing"
+  },
+  {
+   "slug": "customized-invoice-print",
+   "name": "Customized Invoice Print",
+   "category": "doc",
+   "isNew": false,
+   "description": "Design and print fully customized invoices from Tally. Match your brand identity with tailored layouts, colors, and information placement.",
+   "features": [
+    "Custom layouts",
+    "Brand customization",
+    "Multiple formats"
+   ],
+   "bestFor": "All businesses"
+  },
+  {
+   "slug": "document-management-common-path",
+   "name": "Document Management (Common Path)",
+   "category": "doc",
+   "isNew": false,
+   "description": "Eliminate file cabinets and tedious paperwork with our Document Management System (DMS). Organize and archive all your important files digitally. Scan and link documents/vouchers as soft copies on your PC directly to respective transactions in Tally.",
+   "features": [
+    "Digital document storage",
+    "Voucher-document linking",
+    "Quick document retrieval"
+   ],
+   "bestFor": "Manufacturing"
+  },
+  {
+   "slug": "document-management-on-google-drive",
+   "name": "Document Management on Google Drive",
+   "category": "doc",
+   "isNew": true,
+   "description": "Cloud-based document management that eliminates file cabinets and paperwork. Store, organize, and archive all your important files on Google Drive. Scan and link documents/vouchers to respective Tally transactions with easy access from anywhere.",
+   "features": [
+    "Google Drive integration",
+    "Cloud storage",
+    "Remote access"
+   ],
+   "bestFor": "Multi-branch operations"
+  },
+  {
+   "slug": "letterhead-invoice-printing",
+   "name": "Letterhead Invoice Printing",
+   "category": "doc",
+   "isNew": false,
+   "description": "Add your letterhead header and footer to Tally prints. Print invoices directly on plain paper with your letterhead design embedded.",
+   "features": [
+    "Letterhead design",
+    "Header/footer",
+    "Brand integration"
+   ],
+   "bestFor": "All businesses"
+  },
+  {
+   "slug": "offer-appointment-letters",
+   "name": "Offer & Appointment Letters",
+   "category": "doc",
+   "isNew": false,
+   "description": "Generate and print professional offer letters and appointment letters directly from Tally. Fully customizable templates to match your company's branding and HR requirements.",
+   "features": [
+    "Letter templates",
+    "Customizable format",
+    "Auto-population"
+   ],
+   "bestFor": "All businesses"
+  },
+  {
+   "slug": "seal-signature-in-invoice",
+   "name": "Seal & Signature in Invoice",
+   "category": "doc",
+   "isNew": false,
+   "description": "Add your company seal and authorized signature images to invoices automatically. Print professional, authenticated documents directly from Tally.",
+   "features": [
+    "Seal integration",
+    "Signature images",
+    "Auto-placement"
+   ],
+   "bestFor": "All businesses"
+  },
+  {
+   "slug": "cost-center-wise-p-l",
+   "name": "Cost Center-wise P&L",
+   "category": "hr",
+   "isNew": false,
+   "description": "Generate detailed Profit and Loss reports segmented by cost centers. Analyze profitability across different departments, projects, or locations to make informed business decisions.",
+   "features": [
+    "Cost center reports",
+    "Department-wise P&L",
+    "Project profitability"
+   ],
+   "bestFor": "All businesses"
+  },
+  {
+   "slug": "leave-management",
+   "name": "Leave Management",
+   "category": "hr",
+   "isNew": false,
+   "description": "Manage CL (Casual Leave), PL (Privilege Leave), SL (Sick Leave), and DL (Duty Leave) directly in Tally. Track employee leave balances, approvals, and history.",
+   "features": [
+    "Leave types management",
+    "Balance tracking",
+    "Approval workflow"
+   ],
+   "bestFor": "All businesses with employees"
+  },
+  {
+   "slug": "agent-module",
+   "name": "Agent Module",
+   "category": "sales",
+   "isNew": false,
+   "description": "Track Salesman-wise sales daily and tag invoices to respective salesmen, agents, or brokers. Generate Item-wise and Salesman-level reports to analyze performance and design incentive programs.",
+   "features": [
+    "Salesman tracking",
+    "Performance reports",
+    "Commission calculation"
+   ],
+   "bestFor": "Trading"
+  },
+  {
+   "slug": "whatsapp-module",
+   "name": "WhatsApp Module",
+   "category": "sales",
+   "isNew": true,
+   "description": "Send invoices, ledger statements, and outstanding reminders directly via WhatsApp from Tally. Reach customers instantly on their preferred communication channel.",
+   "features": [
+    "WhatsApp integration",
+    "Bulk messaging",
+    "Document sharing"
+   ],
+   "bestFor": "Trading"
+  }
+ ],
+ "saas": [
+  {
+   "name": "PesoWise",
+   "tagline": "Financial Control & Automation",
+   "description": "A modern expense management and petty cash control platform built for growing businesses. Track, approve, audit, and analyze expenses in real time—reducing leakage and improving compliance.",
+   "features": [
+    "Real-time expense tracking",
+    "Petty cash monitoring",
+    "Multi-level approvals",
+    "Audit-ready reports",
+    "Export-ready data"
+   ],
+   "bestFor": "SMEs, trading, manufacturing, service businesses",
+   "url": "https://pesowise.unimisk.com/"
+  },
+  {
+   "name": "ServiceWise",
+   "tagline": "Operations & Automation",
+   "description": "An operations and service management system for logistics and field teams. Manage bookings, staff coordination, customer history, and reporting with real-time visibility.",
+   "features": [
+    "Booking & job management",
+    "Customer history & CRM",
+    "Staff/driver coordination",
+    "Invoice & payment tracking",
+    "Reporting dashboard"
+   ],
+   "bestFor": "Transport, travel operators, field service teams, logistics",
+   "url": "https://servicewise.unimisk.com/"
+  },
+  {
+   "name": "ScoreWise",
+   "tagline": "AI & Analytics",
+   "description": "An AI-powered assessment and performance intelligence platform for institutions and training programs. Automate evaluation, standardize scoring, and track progress with analytics.",
+   "features": [
+    "AI-based scoring & feedback",
+    "Performance analytics",
+    "Progress tracking",
+    "Secure cloud-based access",
+    "Exportable reports"
+   ],
+   "bestFor": "Coaching institutes, education, corporate training",
+   "url": "https://scorewise.mithilmistry.tech/"
+  }
+ ],
+ "partners": [
+  "Tally Prime",
+  "Google Drive",
+  "Microsoft Excel",
+  "Cloud Services",
+  "Barcode System",
+  "WhatsApp Integration"
+ ],
+ "productIndustries": [
+  "Food & Packaging",
+  "Electronics",
+  "Pharmaceuticals",
+  "Textile & Spinning",
+  "Medical & Healthcare",
+  "Education",
+  "Consumer Durables & FMCG",
+  "Chemicals & Fertilizers"
+ ],
+ "credentials": [
+  "Tally Star Associate Partner",
+  "Certified Tally Expert",
+  "Cloud Certified",
+  "GST Compliance Expert"
+ ],
+ "services": [
+  {
+   "id": "sales",
+   "title": "Tally Sales, Service & Software",
+   "description": "Complete Tally Prime sales, licensing, and software solutions. We help you choose the right Tally edition and ensure proper activation for your business needs.",
+   "related": []
+  },
+  {
+   "id": "implementation",
+   "title": "Tally ERP Implementation",
+   "description": "We assess your business, define the right configurations, and roll out Tally ERP with structured training and documentation so your team can adopt it quickly.",
+   "related": []
+  },
+  {
+   "id": "cloud",
+   "title": "Cloud Infrastructure & Tally on Cloud",
+   "description": "Run Tally securely from anywhere, on any device. We design and manage cloud environments that provide high availability, data security, and daily backups.",
+   "related": [
+    {
+     "name": "Document Management on Google Drive",
+     "slug": "document-management-on-google-drive"
+    }
+   ]
+  },
+  {
+   "id": "integration",
+   "title": "Tally Integration & Synchronization",
+   "description": "Connect Tally with other systems (web, CRM, ERP, portals) and set up branch synchronization. Includes trading, quotation, auto-generation of PO, SO, DN, GRN from Tally.",
+   "related": [
+    {
+     "name": "WhatsApp Module",
+     "slug": "whatsapp-module"
+    },
+    {
+     "name": "Document Management on Google Drive",
+     "slug": "document-management-on-google-drive"
+    }
+   ]
+  },
+  {
+   "id": "bi",
+   "title": "Business Intelligence & MIS Reporting",
+   "description": "Convert your Tally data into meaningful dashboards, graphs, and reports for management decision-making. Custom MIS reports tailored to your business needs.",
+   "related": [
+    {
+     "name": "Exploded Reports",
+     "slug": "exploded-reports"
+    },
+    {
+     "name": "Cost Center-wise P&L",
+     "slug": "cost-center-wise-p-l"
+    },
+    {
+     "name": "Per Unit Cost Report",
+     "slug": "per-unit-cost-report"
+    }
+   ]
+  },
+  {
+   "id": "customization",
+   "title": "Tally Customization Services",
+   "description": "Invoice customization, voucher and field format customization, report customization, and industry-specific workflows and controls tailored to your requirements.",
+   "related": [
+    {
+     "name": "Customized Invoice Print",
+     "slug": "customized-invoice-print"
+    },
+    {
+     "name": "Letterhead Invoice Printing",
+     "slug": "letterhead-invoice-printing"
+    },
+    {
+     "name": "Seal & Signature in Invoice",
+     "slug": "seal-signature-in-invoice"
+    },
+    {
+     "name": "Offer & Appointment Letters",
+     "slug": "offer-appointment-letters"
+    }
+   ]
+  },
+  {
+   "id": "configuration",
+   "title": "Tally Configuration",
+   "description": "Complete configuration including Payroll, GST, TDS, Professional Tax, Provident Fund, ESIC, inventory management, and Bill of Materials setup.",
+   "related": [
+    {
+     "name": "Leave Management",
+     "slug": "leave-management"
+    },
+    {
+     "name": "Payroll Voucher Import",
+     "slug": "payroll-voucher-import"
+    },
+    {
+     "name": "GSTR-2B Reconciliation",
+     "slug": "gstr-2b-reconciliation"
+    }
+   ]
+  },
+  {
+   "id": "inventory-manufacturing",
+   "title": "Inventory & Manufacturing Setup",
+   "description": "Bill of Materials, inventory management, and manufacturing process configuration. Optimize stock levels, production planning, and resource allocation.",
+   "related": [
+    {
+     "name": "MRP Module",
+     "slug": "mrp-module"
+    },
+    {
+     "name": "Indent Module",
+     "slug": "indent-module"
+    },
+    {
+     "name": "QC Module",
+     "slug": "qc-module"
+    },
+    {
+     "name": "Barcode Module",
+     "slug": "barcode-module"
+    }
+   ]
+  },
+  {
+   "id": "training-support-amc",
+   "title": "Training, Support & AMC",
+   "description": "Ongoing training, troubleshooting, and annual maintenance contracts (Tally AMC) so your system always runs smoothly with expert support.",
+   "related": []
+  },
+  {
+   "id": "excel-utilities",
+   "title": "Excel to Tally Utilities",
+   "description": "Seamless data import from Excel to Tally for transactions, masters, and bulk entries. Reduce manual work and ensure data accuracy.",
+   "related": [
+    {
+     "name": "Excel Import",
+     "slug": "excel-import"
+    },
+    {
+     "name": "Payroll Voucher Import",
+     "slug": "payroll-voucher-import"
+    },
+    {
+     "name": "Bank Statement Import",
+     "slug": "bank-statement-import"
+    },
+    {
+     "name": "Stock Market Entries Import",
+     "slug": "stock-market-entries-import"
+    }
+   ]
+  },
+  {
+   "id": "evaluation",
+   "title": "Evaluation & Consultation",
+   "description": "We ensure implementation takes the right approach with proper time, budget, and commitment assessment using time-tested methodology.",
+   "related": []
+  }
+ ],
+ "packages": [
+  {
+   "title": "CMS Payment Module",
+   "note": "As per your bank format",
+   "related": {
+    "name": "CMS Module",
+    "slug": "cms-module"
+   }
+  },
+  {
+   "title": "Weighbridge Module",
+   "note": "Customized to your requirements",
+   "related": null
+  },
+  {
+   "title": "Voucher & Master Tracking",
+   "note": "Track creation and alteration",
+   "related": null
+  },
+  {
+   "title": "Commission Calculation",
+   "note": "Module as per your requirement",
+   "related": {
+    "name": "Agent Module",
+    "slug": "agent-module"
+   }
+  },
+  {
+   "title": "Export Documentation",
+   "note": "Complete export docs from Tally",
+   "related": null
+  },
+  {
+   "title": "Auto Stock Journal",
+   "note": "Automatic after sales",
+   "related": null
+  },
+  {
+   "title": "Duplicate Entry Prevention",
+   "note": "Disable duplicate entries",
+   "related": {
+    "name": "Duplicate Reference Number Check",
+    "slug": "duplicate-reference-number-check"
+   }
+  },
+  {
+   "title": "Material Requirement Planning",
+   "note": "MRP module",
+   "related": {
+    "name": "MRP Module",
+    "slug": "mrp-module"
+   }
+  },
+  {
+   "title": "Auto PO after Sales",
+   "note": "Automated purchase orders",
+   "related": null
+  }
+ ],
+ "cover": [
+  {
+   "title": "Accounting",
+   "description": "Integrate bookkeeping with all operations for accurate information including basic functionality."
+  },
+  {
+   "title": "Sales Management",
+   "description": "Boost sales productivity, improve win rates, grow revenues and help manage decision-making processes."
+  },
+  {
+   "title": "Point of Sale",
+   "description": "Barcode scanning functionality provides efficient, streamlined customer experience."
+  },
+  {
+   "title": "Billing",
+   "description": "Manage contracts, create recurring invoices, bill timesheets, and get paid faster."
+  },
+  {
+   "title": "Manufacturing",
+   "description": "Manage, plan, track and schedule all your manufacturing operations efficiently."
+  },
+  {
+   "title": "Purchase",
+   "description": "Get the best from your supply chain and improve your inventory performance."
+  }
+ ],
+ "contact": {
+  "phone1": {
+   "label": "+91 80008 45035",
+   "href": "tel:+918000845035"
+  },
+  "phone2": {
+   "label": "+91 81603 25372",
+   "href": "tel:+918160325372"
+  },
+  "whatsapp": "https://wa.me/918000845035",
+  "email": "info@unimisk.com",
+  "landline": {
+   "label": "079 4005 0150",
+   "href": "tel:+917940050150"
+  },
+  "offices": [
+   {
+    "name": "Nehru Nagar (Primary)",
+    "address": "10th Floor, Stratum @ Venus Ground, C-1008, West Wing, Nehru Nagar, Near Jhansi Rani Statue, Ahmedabad 380015",
+    "phone": null
+   },
+   {
+    "name": "Navrangpura Office",
+    "address": "Bhavani Chambers, 8, Second Floor, Ashram Road, Near Times of India, Navrangpura, Ahmedabad 380009",
+    "phone": {
+     "label": "079 4005 0150",
+     "href": "tel:+917940050150"
+    }
+   }
+  ]
+ }
+}

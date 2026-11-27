@@ -1,0 +1,13 @@
+{
+  "name": "unimisk-website",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Marketing website for Unimisk ERP Solutions (static HTML/CSS/JS, no dependencies).",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
